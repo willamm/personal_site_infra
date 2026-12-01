@@ -10,6 +10,11 @@ jobs:
     environment: terraform
     steps:
     - uses: actions/checkout@v1
+    - name: Setup Terraform
+      uses: hashicorp/setup-terraform@v4
+      with:
+        terraform_version: "1.8.1"
+        terraform_wrapper: false
     - name: Verify Terraform version
       run: terraform --version
     - name: Add AWS credentials for Terraform to use
