@@ -58,7 +58,7 @@ module "website_s3_bucket" {
 
 module "github_oidc" {
   source  = "unfunco/oidc-github/aws"
-  version = "1.1.1"
+  version = "3.1.0"
   github_repositories = [
     "willamm/my-personal-site",
   ]
