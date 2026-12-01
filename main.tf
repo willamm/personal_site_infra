@@ -59,7 +59,7 @@ module "website_s3_bucket" {
 module "github_oidc" {
   source  = "unfunco/oidc-github/aws"
   version = "3.1.0"
-  github_repositories = [
+  github_subjects = [
     "willamm/my-personal-site",
   ]
   iam_role_inline_policies = {
