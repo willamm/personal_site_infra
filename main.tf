@@ -29,7 +29,7 @@ terraform {
       version = "4.0.4"
     }
   }
-  required_version = "<= 1.8.1"
+  required_version = "<= 1.17.2"
 }
 
 provider "aws" {
